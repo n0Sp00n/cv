@@ -14,9 +14,7 @@
 
 ### 🎬 The CV, as a video
 
-https://github.com/n0Sp00n/cv/raw/main/cv-video.mp4
-
-[Download / open the 60s reel ↗](cv-video.mp4)
+**[▶ Watch the 60s reel on Google Drive](https://drive.google.com/file/d/1DOxfZFlqIWhQZid3SiAdrT1ryj-5b19c/view?usp=sharing)**
 
 ---
 
